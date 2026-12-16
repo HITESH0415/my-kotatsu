@@ -1,7 +1,9 @@
 package org.koitharu.kotatsu.settings
 
+import android.content.Intent
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.LayerDrawable
+import android.net.Uri
 import android.os.Bundle
 import android.view.View
 import androidx.annotation.StringRes
@@ -82,7 +84,14 @@ class RootSettingsFragment : BasePreferenceFragment(0) {
 			router.showWrapAnnouncement()
 			true
 		}
-
+		"tg_slowburn" -> {
+			startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/slowburn069")))
+			true
+		}
+		"tg_hitu" -> {
+			startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/HITU5644")))
+			true
+		}
 		else -> super.onPreferenceTreeClick(preference)
 	}
 

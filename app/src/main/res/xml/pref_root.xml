@@ -97,4 +97,30 @@
 
 	</PreferenceCategory>
 
+	<PreferenceCategory android:title="@string/settings_group_community">
+
+		<Preference
+			android:icon="@drawable/ic_telegram"
+			android:key="tg_slowburn"
+			android:persistent="false"
+			android:summary="https://t.me/slowburn069"
+			android:title="Slowburn" />
+
+		<Preference
+			android:icon="@drawable/ic_telegram"
+			android:key="tg_hitu"
+			android:persistent="false"
+			android:summary="https://t.me/HITU5644"
+			android:title="HITU" />
+
+		<ListPreference
+			android:defaultValue="manga"
+			android:entries="@array/world_profile_entries"
+			android:entryValues="@array/world_profile_values"
+			android:key="choose_world"
+			android:persistent="true"
+			android:title="@string/choose_world_title" />
+
+	</PreferenceCategory>
+
 </PreferenceScreen>
