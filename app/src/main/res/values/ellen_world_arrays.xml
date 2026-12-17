@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="world_profile_entries" translatable="false">
+        <item>Manga</item>
+        <item>Hentai</item>
+        <item>Movies &amp; Shows</item>
+        <item>Clone Repo / Tools</item>
+    </string-array>
+    <string-array name="world_profile_values" translatable="false">
+        <item>manga</item>
+        <item>hentai</item>
+        <item>movies</item>
+        <item>tools</item>
+    </string-array>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_group_community" translatable="false">Community &amp; Links</string>
+    <string name="choose_world_title" translatable="false">Choose Your World</string>
+</resources>
