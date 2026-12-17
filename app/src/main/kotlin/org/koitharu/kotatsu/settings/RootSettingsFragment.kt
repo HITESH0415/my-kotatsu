@@ -80,6 +80,11 @@ class RootSettingsFragment : BasePreferenceFragment(0) {
 	}
 
 	override fun onPreferenceTreeClick(preference: Preference): Boolean = when (preference.key) {
+		"choose_world" -> {
+			startActivity(android.content.Intent(requireContext(), WorldHubActivity::class.java))
+			true
+		}
+
 		KEY_WRAP -> {
 			router.showWrapAnnouncement()
 			true
