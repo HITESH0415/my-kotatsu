@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - devel
+      - ellen-world-hub
 
 jobs:
   build:
