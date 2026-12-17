@@ -17,8 +17,8 @@
 	<string name="comick_clientId" translatable="false">eGUzQOGBVsiLOBuxvaoRUjqxtuMUEosL</string>
 	<string name="mangabaka_clientId" translatable="false">VZzxpGpiTTcjWfrpkXkevOrdUKEvUVGm</string>
 	<string name="hardcover_clientId" translatable="false">e7006c34-19cd-485d-9d71-f32bd4e4d55f</string>
-    <string name="sync_authority_favourites">io.github.kotatsuredo.kotatsu.favourites</string>
-    <string name="sync_authority_history">io.github.kotatsuredo.kotatsu.history</string>
+    <string name="sync_authority_favourites">io.github.hitesh0415.mykotatsu.favourites</string>
+    <string name="sync_authority_history">io.github.hitesh0415.mykotatsu.history</string>
 	<string name="tg_backup_bot_name" translatable="false">kotatsu_backup_bot</string>
 	<string name="discord_app_id" translatable="false">1395464028611940393</string>
 	<string name="app_icon_url" translatable="false">https://raw.githubusercontent.com/Kotatsu-Redo/Kotatsu-Redo/refs/heads/devel/metadata/en-US/images/icon.png</string>
